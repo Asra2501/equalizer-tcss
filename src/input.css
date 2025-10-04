@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --color-aquablue: #66e2dc;
+    --color-darkpeach: #fa7453;
+    --color-lightorange: #ffb964;
+    --color-whitesmoke: #fcfaf9;
+    --color-charcoal: #191826;
+
+    --font-ibm-plex-sans: "IBM Plex Sans", sans-serif;
+}
